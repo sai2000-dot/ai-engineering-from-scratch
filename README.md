@@ -46,3 +46,7 @@ Study the theory, understand the mathematics, implement the concepts, conduct ex
 ## Status
 
 Under active development.
+
+## Git Collaboration Practice
+
+Practicing Git branches, merging, fetching, and pulling remote changes.
